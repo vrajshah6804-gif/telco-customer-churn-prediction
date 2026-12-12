@@ -1,0 +1,52 @@
+{
+    "dataset_rows": 7043,
+    "dataset_columns": 21,
+    "missing_total_charges_before_cleaning": 11,
+    "training_rows": 5634,
+    "testing_rows": 1409,
+    "selection_metric": "5-fold CV average precision",
+    "selected_model": "Logistic Regression",
+    "decision_threshold": 0.5,
+    "models": {
+        "Logistic Regression": {
+            "cv_average_precision_mean": 0.6616561497949907,
+            "cv_average_precision_std": 0.019353571740782758,
+            "accuracy": 0.8055358410220014,
+            "precision": 0.6572327044025157,
+            "recall": 0.5588235294117647,
+            "f1_score": 0.6040462427745664,
+            "pr_auc": 0.6343385058492537,
+            "roc_auc": 0.8421349040274871,
+            "confusion_matrix": [
+                [
+                    926,
+                    109
+                ],
+                [
+                    165,
+                    209
+                ]
+            ]
+        },
+        "Random Forest": {
+            "cv_average_precision_mean": 0.6499553202179514,
+            "cv_average_precision_std": 0.02004568944536297,
+            "accuracy": 0.794889992902768,
+            "precision": 0.6470588235294118,
+            "recall": 0.5,
+            "f1_score": 0.5641025641025641,
+            "pr_auc": 0.6415661019699017,
+            "roc_auc": 0.8365186390761838,
+            "confusion_matrix": [
+                [
+                    933,
+                    102
+                ],
+                [
+                    187,
+                    187
+                ]
+            ]
+        }
+    }
+}
